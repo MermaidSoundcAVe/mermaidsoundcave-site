@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/contactme", "destination": "/contact", "permanent": true },
+    { "source": "/about-1", "destination": "/about#mermaid", "permanent": true },
+    { "source": "/faq", "destination": "/about#faq", "permanent": true },
+    { "source": "/resume", "destination": "/about#credentials", "permanent": true }
+  ]
+}
