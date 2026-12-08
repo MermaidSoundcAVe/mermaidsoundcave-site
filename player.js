@@ -84,7 +84,7 @@
     active.querySelector('.pfill').style.width = '0%';
     // In a track list, roll straight into the next track — keeps them listening.
     var next = active.nextElementSibling;
-    if (next && next.classList.contains('player') && active.parentNode.classList.contains('tracks')) start(next);
+    if (next && next.classList.contains('player') && !next.hidden && active.parentNode.classList.contains('tracks')) start(next);
   });
 
   document.querySelectorAll('.player').forEach(build);
