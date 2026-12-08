@@ -1,10 +1,46 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "redirects": [
-    { "source": "/contactme", "destination": "/contact", "permanent": true },
-    { "source": "/about-1", "destination": "/about#mermaid", "permanent": true },
-    { "source": "/faq", "destination": "/about#faq", "permanent": true },
-    { "source": "/resume", "destination": "/about#credentials", "permanent": true }
-  ]
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/contactme",
+   "destination": "/contact",
+   "permanent": true
+  },
+  {
+   "source": "/about-1",
+   "destination": "/about#mermaid",
+   "permanent": true
+  },
+  {
+   "source": "/faq",
+   "destination": "/about#faq",
+   "permanent": true
+  },
+  {
+   "source": "/resume",
+   "destination": "/about#credentials",
+   "permanent": true
+  },
+  {
+   "source": "/mermaid-garden",
+   "destination": "/about#mermaid",
+   "permanent": false
+  },
+  {
+   "source": "/holiday-single",
+   "destination": "/demos#singing",
+   "permanent": false
+  },
+  {
+   "source": "/videos",
+   "destination": "https://www.youtube.com/@mermaidsoundcave",
+   "permanent": false
+  },
+  {
+   "source": "/youtube",
+   "destination": "https://www.youtube.com/@mermaidsoundcave",
+   "permanent": false
+  }
+ ]
 }
