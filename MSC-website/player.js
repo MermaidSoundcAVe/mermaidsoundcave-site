@@ -18,11 +18,11 @@
   function build(el) {
     var title = el.dataset.title || 'Listen';
     el.innerHTML =
-      '<button class="pbtn" type="button" aria-label="Play ' + title.replace(/"/g, '') + '">' + ICON_PLAY + '</button>' +
+      '<button class="pbtn" type="button" aria-label="Play ' + title.replace(/"/g, '').replace(/^Play /i, '') + '">' + ICON_PLAY + '</button>' +
       '<div class="pinfo">' +
         '<div class="ptitle"></div>' +
         (el.dataset.sub ? '<div class="psub"></div>' : '') +
-        '<div class="pbar" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="pfill"></div></div>' +
+        '<div class="pbar" role="slider" aria-label="Seek — ' + title.replace(/"/g, '') + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="pfill"></div></div>' +
       '</div>' +
       '<div class="ptime">' + (el.dataset.len || '') + '</div>';
     el.querySelector('.ptitle').textContent = title;

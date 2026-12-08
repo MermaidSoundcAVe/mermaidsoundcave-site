@@ -170,7 +170,7 @@ section{padding-block:72px}
   body{font-size:16px}
   section{padding-block:52px}
   .hero .wrap,.cave .wrap,.two-col{grid-template-columns:1fr}
-  .hero-art{min-height:0;order:-1}
+  .hero-art{min-height:0;order:2}
   .hero-art img{max-width:300px;margin:0 auto}
   .numbers .grid{grid-template-columns:repeat(2,1fr);row-gap:28px}
   .cards,.steps,.qa,.playlists{grid-template-columns:1fr}
@@ -201,7 +201,7 @@ section{padding-block:72px}
 .card .player{margin:0 0 14px;padding:10px 12px;background:rgba(2,22,37,.7)}
 .card .player .pbtn{width:38px;height:38px}
 .card .player .ptitle{font-size:.88rem}
-.hero .player{margin-top:24px;max-width:470px}
+.hero .player{margin:6px 0 22px;max-width:470px}
 .more-v123{margin-top:18px;font-size:.88rem;color:var(--muted)}
 .more-v123 a{color:var(--pale);margin-right:14px;white-space:nowrap}
 .demo-block + .demo-block{margin-top:28px}
@@ -235,3 +235,11 @@ section{overflow-x:clip}
 .player[hidden]{display:none}
 .show-more{margin-top:10px;background:none;border:1px solid var(--rule);color:var(--pale);border-radius:999px;padding:8px 16px;font:600 .85rem var(--sans);cursor:pointer}
 .show-more:hover{border-color:var(--mint);color:var(--mint)}
+
+/* Review fixes (Dec 8 2026) */
+.hero-name{font-family:var(--display);color:var(--mint);font-size:1.15rem;letter-spacing:.02em;margin:-8px 0 14px}
+.quote cite a{color:inherit}
+.dl{margin:8px 0 0;font-size:.85rem}
+.dl a{color:var(--pale)}
+@media (max-width:760px){.hero-art img{max-width:240px}}
+@media (max-width:760px){.hero{padding-block:28px 28px}.hero .tagline{font-size:1.05rem}}

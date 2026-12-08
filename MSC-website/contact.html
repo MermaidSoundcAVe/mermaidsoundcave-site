@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get a Quote — Female Voice Over | Mermaid SoundcAVe</title>
-<meta name="description" content="Request a voice over quote from Amie Vreeken. Personal reply today; broadcast-ready files in 1–4 hours.">
+<meta name="description" content="Request a voice over quote from Amie Vreeken. Personal reply the same business day; edited files typically in 1–4 hours.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +33,7 @@
     <div class="wrap" style="display:block">
       <p class="eyebrow">Get a quote</p>
       <h1>Tell me about your project.</h1>
-      <p class="lede">I read every message myself. You'll have a personal reply today — and broadcast-ready audio in 1–4 hours once we're rolling.</p>
+      <p class="lede">I read every message myself. You'll get a personal reply the same business day — and edited files typically in 1–4 hours during Pacific business hours once we're rolling.</p>
     </div>
   </section>
 
@@ -45,21 +45,22 @@
         <input type="hidden" name="_subject" value="New quote request — mermaidsoundcave.com">
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
-        <div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
-        <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-        <div><label for="company">Company or agency</label><input id="company" name="company" autocomplete="organization"></div>
-        <div><label for="type">Project type</label>
-          <select id="type" name="project_type">
+        <div><label for="name">Your name *</label><input id="name" name="name" required autocomplete="name"></div>
+        <div><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div><label for="company">Company or agency (optional)</label><input id="company" name="company" autocomplete="organization"></div>
+        <div><label for="type">Project type *</label>
+          <select id="type" name="project_type" required>
+            <option value="" disabled selected>Select a project type</option>
             <option>TV commercial</option><option>Radio commercial</option><option>Online / social ad</option>
             <option>Corporate / explainer narration</option><option>eLearning</option><option>Animation</option>
             <option>Video game</option><option>IVR / phone system</option><option>Singing / jingle</option><option>Something else</option>
           </select></div>
-        <div><label for="deadline">Deadline</label><input id="deadline" name="deadline" placeholder="e.g. Friday 5pm ET"></div>
+        <div><label for="deadline">Deadline (optional)</label><input id="deadline" name="deadline" placeholder="e.g. Friday 5pm ET"></div>
         <div><label for="budget">Budget (optional)</label><input id="budget" name="budget" placeholder="Helps me quote the right usage"></div>
-        <div class="full"><label for="msg">Script, length and where it will run</label><textarea id="msg" name="message" required placeholder="Paste the script or a link, word count or runtime, and where it will air (web, regional TV, national…)"></textarea></div>
+        <div class="full"><label for="msg">Script, length and where it will run *</label><textarea id="msg" name="message" required placeholder="Paste the script or a link, word count or runtime, and where it will air (web, regional TV, national…)"></textarea></div>
         <div class="full"><button class="btn" type="submit">Send</button>
           <p class="note" id="form-status" role="status" aria-live="polite"></p>
-          <p class="note">Prefer email? <a href="mailto:AV@MermaidSoundcAVe.com">AV@MermaidSoundcAVe.com</a></p></div>
+          <p class="note">* Required. Prefer email? <a href="mailto:AV@MermaidSoundcAVe.com">AV@MermaidSoundcAVe.com</a></p></div>
       </form>
     </div>
   </section>
@@ -89,7 +90,7 @@
       fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
         .then(function(r){ if(r.ok){ location.href='thanks.html'; } else { throw 0; } })
         .catch(function(){ btn.disabled=false; btn.textContent='Send';
-          st.textContent="That didn't go through. Please email me at AV@MermaidSoundcAVe.com and I'll reply today."; });
+          st.textContent="That didn't go through. Please email me at AV@MermaidSoundcAVe.com and I'll reply the same business day."; });
     });
   })();
 </script>
