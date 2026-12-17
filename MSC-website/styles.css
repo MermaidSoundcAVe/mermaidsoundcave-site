@@ -243,3 +243,8 @@ section{overflow-x:clip}
 .dl a{color:var(--pale)}
 @media (max-width:760px){.hero-art img{max-width:240px}}
 @media (max-width:760px){.hero{padding-block:28px 28px}.hero .tagline{font-size:1.05rem}}
+
+/* Phone fix (Dec 16 2026): sample players stay inside the screen; long titles wrap instead of cutting off */
+.tracks{grid-template-columns:minmax(0,1fr)}
+.card .player .ptitle,.card .player .psub{white-space:normal}
+@media (max-width:960px){.ptitle,.psub{white-space:normal}}
